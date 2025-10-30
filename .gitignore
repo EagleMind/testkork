@@ -1,0 +1,16 @@
+node_modules/
+.env
+dist/
+build/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+*.pem
+*.key
+*.crt
+.idea/
+.vscode/
+.tmp/
+
